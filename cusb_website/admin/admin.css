@@ -1,0 +1,301 @@
+/* =========================
+ADMIN GLOBAL
+========================= */
+body {
+    background: #f4f6f9;
+}
+
+.admin-container {
+    display: flex;
+    min-height: calc(100vh - 120px);
+}
+
+/* =========================
+SIDEBAR
+========================= */
+.sidebar {
+    width: 250px;
+    background: #002147;
+    color: white;
+    padding: 25px 15px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.sidebar h2 {
+    margin-bottom: 25px;
+    font-size: 22px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 10px;
+}
+
+/* MENU */
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    border-radius: 6px;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.sidebar ul li a:hover {
+    background: #0056b3;
+    padding-left: 20px;
+}
+
+/* =========================
+ADMIN CONTENT
+========================= */
+.admin-content {
+    flex: 1;
+    padding: 30px;
+}
+
+.admin-content h2 {
+    margin-bottom: 15px;
+    color: #003366;
+}
+
+/* =========================
+DASHBOARD CARDS
+========================= */
+.admin-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.admin-card {
+    width: 220px;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+    color: #003366;
+    font-weight: bold;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.admin-card:hover {
+    transform: translateY(-8px);
+    background: #003366;
+    color: white;
+}
+
+/* Logout Card */
+.admin-card.logout {
+    background: #ff4d4d;
+    color: white;
+}
+
+.admin-card.logout:hover {
+    background: #cc0000;
+}
+
+/* =========================
+ADMIN FORM
+========================= */
+.admin-form-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.admin-form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #003366;
+}
+
+.admin-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-form label {
+    margin: 12px 0 5px;
+    font-weight: 500;
+}
+
+.admin-form input,
+.admin-form textarea,
+.admin-form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.admin-form input:focus,
+.admin-form textarea:focus,
+.admin-form select:focus {
+    border-color: #003366;
+    outline: none;
+}
+
+/* BUTTON */
+.admin-form button {
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #003366;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.admin-form button:hover {
+    background: #002244;
+}
+
+/* SUCCESS & ERROR */
+.success-msg {
+    text-align: center;
+    color: green;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.error {
+    text-align: center;
+    color: red;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* =========================
+TABLE (MANAGE NOTICE)
+========================= */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.admin-table th {
+    background: #003366;
+    color: white;
+}
+
+.admin-table tr:hover {
+    background: #f1f5fb;
+}
+
+/* ACTION BUTTONS */
+.btn-edit {
+    background: #28a745;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-delete {
+    background: #dc3545;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* =========================
+LOGIN PAGE
+========================= */
+.login-container {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-form {
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.login-form h2 {
+    margin-bottom: 20px;
+    color: #003366;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 10px;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+    .admin-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        text-align: center;
+    }
+
+    .sidebar ul li a {
+        text-align: center;
+    }
+
+    .admin-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .admin-content {
+        padding: 20px;
+    }
+}
+
+
+/* ACTIVE MENU */
+.sidebar ul li a.active {
+    background: #0056b3;
+    font-weight: bold;
+}
